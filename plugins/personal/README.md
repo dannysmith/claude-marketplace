@@ -14,7 +14,6 @@ Danny's personal Claude Code plugin for productivity and development workflows.
 | Skill | Description |
 | --- | --- |
 | `/personal:dev <subcommand>` | Project development utilities - init, new, complete, renumber, prime |
-| `/personal:morning` | Morning planning session with briefing, tasks, and day planning |
 | `/personal:house-style` | Danny's default visual style: brand, palette, type, starter CSS, components and examples for pages, tools, slides and images |
 | `/personal:video-creator` | Short videos (promos, explainers, animated slides) authored as HTML and rendered with Playwright and ffmpeg |
 
@@ -50,11 +49,3 @@ None
 ## LSPs
 
 None
-
-## Dependencies
-
-This plugin integrates with:
-
-- [taskdn](https://github.com/dannysmith/taskdn) - CLI task manager (for task commands)
-- [tdn-marketplace](https://github.com/dannysmith/tdn-marketplace) - Claude Code plugin for taskdn
-- Obsidian vault at `~/notes/` (for morning planning)

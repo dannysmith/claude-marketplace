@@ -20,7 +20,7 @@ Then install individual plugins:
 
 | Plugin | Description | For Others? |
 | --- | --- | --- |
-| `personal` | Morning planning, task management, video creation and custom agents tailored to my workflow | No |
+| `personal` | Project and task doc management, house style and video creation, tailored to my workflow | No |
 | `css-expert` | Modern CSS house style and platform features - cascade layers, tokens, container queries, OKLCH, popover, anchor positioning | Yes |
 | `writing` | Writing voice, quality checking, deslopping, and style enforcement | No |
 
@@ -28,12 +28,9 @@ Then install individual plugins:
 
 My daily driver plugin with:
 
-- **Skills**: `/personal:dev` (project init, task management, context priming), `/personal:morning` (day planning), `/personal:video-creator` (promos, explainers and animated slides rendered from HTML)
+- **Skills**: `/personal:dev` (project init, task management, context priming), `/personal:house-style` (my default visual style), `/personal:video-creator` (promos, explainers and animated slides rendered from HTML)
 
-This plugin is configured for my specific workflow and integrates with:
-
-- [taskdn](https://github.com/dannysmith/taskdn) - my CLI task manager
-- My Obsidian vault for notes and day planning
+Morning planning used to live here. It's now the `morning-planning` account skill, kept in [morning-briefing-generator](https://github.com/dannysmith/morning-briefing-generator).
 
 ### writing
 
@@ -56,5 +53,5 @@ A skill for modern CSS development, useful for anyone. Covers:
 
 ## Related
 
-- [taskdn](https://github.com/dannysmith/taskdn) - CLI task manager (required for `personal` plugin task commands)
+- [taskdn](https://github.com/dannysmith/taskdn) - CLI task manager
 - [tdn-marketplace](https://github.com/dannysmith/tdn-marketplace) - Claude Code plugin for taskdn integration
